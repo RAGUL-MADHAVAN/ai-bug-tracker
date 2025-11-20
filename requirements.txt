@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+sqlite-utils
+python-dotenv
+requests
+transformers
+torch
+sentencepiece
+huggingface_hub
+
+presidio-analyzer
+presidio-anonymizer
+
+#(Required for detecting names, addresses, phone numbers, etc.)
+#python -m spacy download en_core_web_lg
